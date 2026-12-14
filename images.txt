@@ -64,4 +64,7 @@
 #elasticsearch:8.17.1
 
 # 2026-11-26
-cars10/elasticvue:1.17.0
+#cars10/elasticvue:1.17.0
+
+# 2026-12-14
+lancelrq/qwen3-asr-service:2.4.2
